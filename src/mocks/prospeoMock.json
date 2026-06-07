@@ -3,12 +3,14 @@
     "name": "Alex Rivera",
     "title": "VP of Engineering",
     "email": "alex.rivera@mockcompany.com",
+    "company": "vercel.com",
     "linkedin": "https://linkedin.com/in/alex-rivera-demo"
   },
   {
     "name": "Sarah Chen",
     "title": "Founder & CEO",
     "email": "sarah@mockcompany.com",
+    "company": "netlify.com",
     "linkedin": "https://linkedin.com/in/sarah-chen-demo"
   }
 ]

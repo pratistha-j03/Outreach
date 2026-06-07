@@ -16,7 +16,7 @@ export async function fetchLookalikes(seedDomain) {
         'X-Api-Token': config.oceanApiKey
       },
       body: JSON.stringify({
-        seedDomain: [seedDomain],
+        domains: [seedDomain],
         limit: 10
       })
     })
